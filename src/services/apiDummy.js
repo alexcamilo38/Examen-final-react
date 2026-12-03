@@ -1,4 +1,4 @@
-
+//importamos el axios para hacer peticiones HTTP
 import axios from 'axios';
 
 export const apiDummy = axios.create({

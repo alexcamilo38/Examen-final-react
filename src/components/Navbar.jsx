@@ -1,5 +1,5 @@
 import { useNavigate, useLocation } from 'react-router-dom';
-
+//botones de navegacion del navbar
 const BOTONES = [
   { texto: 'Inicio', icono: '🏠', ruta: '/', exacta: true },
   { texto: 'Vitrina', icono: '🪟', ruta: '/catalogo', exacta: false },

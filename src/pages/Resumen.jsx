@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-
+//importamos el carrito de compras
 import { useCarritoStore } from '../store/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 

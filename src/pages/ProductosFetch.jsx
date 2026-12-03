@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
-
+// esta es la pai libre 
 const URL_FAKESTORE = 'https://fakestoreapi.com/products';
 
 function ProductosFetch() {
@@ -12,7 +12,7 @@ function ProductosFetch() {
   const [error, setError] = useState(null); 
   const [busqueda, setBusqueda] = useState(''); 
  
-
+//cargamos todo los productos con fetch
   const agregarProducto = useCarritoStore((state) => state.agregarProducto);
 
  

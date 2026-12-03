@@ -1,4 +1,4 @@
-
+//importamos useNavigate para navegar entre rutas
 import { useNavigate } from 'react-router-dom';
 
 import { useCarritoStore } from '../store/useCarritoStore.js';
@@ -7,7 +7,7 @@ import { formatearPrecio } from '../utils/formato.js';
 function Carrito() {
   const navigate = useNavigate();
 
- 
+ {/* utlizamos el store del carrito */}
   const productos = useCarritoStore((state) => state.productos);
   const sumarCantidad = useCarritoStore((state) => state.sumarCantidad);
   const restarCantidad = useCarritoStore((state) => state.restarCantidad);
