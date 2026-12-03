@@ -1,9 +1,11 @@
 //importamos NavLink, Outlet que nos perminen navegar por las rutas hijas
 import { NavLink, Outlet } from 'react-router-dom';
 
-import compras from '../../assets/compras.jpg';
+import compras from '../assets/compras.jpg';
+import { useCarritoStore } from '../store/useCarritoStore.js';
 
 function SectionCompras() {
+  const distintos = useCarritoStore((state) => state.productos.length);
  
   return (
     <section className="seccion">

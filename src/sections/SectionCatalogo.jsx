@@ -1,6 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
 //importamos las imagen de catalogo
-import catalogo from '../../assets/Catalogo.jpg';
+import catalogo from '../assets/Catalogo.jpg';
 //cargamos toda la informacion que le pertenece a SectionCatalogo
 function SectionCatalogo() {
   return (
