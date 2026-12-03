@@ -3,5 +3,5 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
 plugins: [react()],
-base: '/Examen-final-react/', 
+base: '/Examen-final-react/'
 });
